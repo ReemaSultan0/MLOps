@@ -13,6 +13,7 @@ Results: Achieves an accuracy of ~96.8% and saves the trained weights to model.p
 Visualization: Uses matplotlib to display test images along with their true and predicted labels (Green for correct, Red for incorrect).
 
 🛠️ Requirements
+
 torch
 
 torchvision
